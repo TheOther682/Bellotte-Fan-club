@@ -1,0 +1,46 @@
+body {
+	background: white;
+	font-family: "Times New Roman", Times serif;
+	font-size: 12pt;
+	color: #040066;
+	Text-align: center;
+}
+h1{
+	display:inline-block;
+	background: LightBlue;
+	font-size: 32pt;
+	color: maroon;
+	padding: 5px 10px;
+	margin: 20px auto;
+}
+h2{
+	Text-align: left;
+	background: lightblue;
+	font-size: 16pt;
+	color: DarkBlue;
+}
+img{
+	display: block;
+	float: left;
+	margin: 0 15px 15px 0;
+}
+p{
+	Background: white;
+	font-family: "times New Roman", Times, serif;
+	font-size: 12pt;
+}
+p.shrt{
+	display:inline-block;
+	Background: lightyellow;
+	width: 400px;
+	padding: 5px 10px;
+	margin: 10px 3px;
+	Text-align: center;
+}
+.row{
+	display: flex;
+	gap: 20px;
+}
+Li{
+	Text-align: left;
+55>
